@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI და თანამედროვე ტექნოლოგიების ცენტრი — ხელოვნური ინტელექტის, ნეირონული ქსელების, რობოტიკისა და კიბერუსაფრთხოების 7–10 თვიანი პრაქტიკული პროგრამები.">
+  <meta name="keywords" content="AI კურსები, ხელოვნური ინტელექტი, მანქანური სწავლება, NLP, რობოტიკა, კიბერუსაფრთხოება, Cloud AI, თბილისი">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#050814">
+  <link rel="canonical" href="https://coursestestai.netlify.app/">
+
+  <!-- Open Graph / მესენჯერებისა და სოციალური ქსელების გაზიარება -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ka_GE">
+  <meta property="og:site_name" content="AI და თანამედროვე ტექნოლოგიების ცენტრი">
+  <meta property="og:url" content="https://coursestestai.netlify.app/">
+  <meta property="og:title" content="AI და თანამედროვე ტექნოლოგიების ცენტრი — მომავლის პროფესიები">
+  <meta property="og:description" content="7–10 თვიანი პრაქტიკული პროგრამები ხელოვნურ ინტელექტში, ნეირონულ ქსელებში, რობოტიკასა და კიბერუსაფრთხოებაში. პრაქტიკოსი მენტორები, GPU ლაბორატორია და რეალური AI პროექტები.">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI და თანამედროვე ტექნოლოგიების ცენტრი">
+  <meta name="twitter:description" content="ისწავლე AI, NLP, რობოტიკა და Cloud უსაფრთხოება რეალურ პროექტებზე — ონლაინ რეგისტრაცია დაწყებულია.">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050814'/%3E%3Cpath d='M16 4l10 6v12l-10 6-10-6V10l10-6z' fill='none' stroke='%2300f0ff' stroke-width='2.2'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%2300f0ff'/%3E%3C/svg%3E">
+
+  <title>AI და თანამედროვე ტექნოლოგიების ცენტრი — მთავარი</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <!-- დინამიკური ფონური ვიზუალები -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- საერთო ფიქსირებული ნავიგაცია -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="AI ცენტრი — მთავარი გვერდი">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="#00f0ff" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="12" cy="12" r="3" fill="#00f0ff"/>
+            <path d="M12 2V9M12 15V22M4 6.5L9.4 10.5M14.6 13.5L20 17.5M20 6.5L14.6 10.5M9.4 13.5L4 17.5" stroke="#a855f7" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">AI ცენტრი</span>
+          <span class="brand-subtitle">TECH &amp; INNOVATION HUB</span>
+        </span>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="მენიუს გახსნა" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="მთავარი ნავიგაცია">
+        <ul class="nav-list">
+          <li>
+            <a href="index.html" class="nav-link active" aria-current="page">მთავარი</a>
+          </li>
+          <li class="nav-dropdown" id="directionsDropdown">
+            <button type="button" class="nav-link dropdown-trigger" id="dropdownTrigger" aria-expanded="false" aria-haspopup="true">
+              <span>მიმართულებები</span>
+              <svg class="dropdown-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="dropdown-menu" role="menu" aria-labelledby="dropdownTrigger">
+              <a href="register.html?course=ai-ml" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item-title">AI და მანქანური სწავლება</span>
+                  <span class="dropdown-item-desc">9 თვე • 72 სესია • ჰიბრიდული</span>
+                </span>
+              </a>
+              <a href="register.html?course=nlp-cv" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item-title">ნეირონული ქსელები და NLP</span>
+                  <span class="dropdown-item-desc">10 თვე • 80 სესია • გაღრმავებული</span>
+                </span>
+              </a>
+              <a href="register.html?course=robotics" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><rect x="5" y="7" width="14" height="11" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M12 3v4M9 12h.01M15 12h.01M9 15.5h6M3 12h2m14 0h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item-title">რობოტიკა და IoT სისტემები</span>
+                  <span class="dropdown-item-desc">8 თვე • 64 სესია • ლაბორატორიული</span>
+                </span>
+              </a>
+              <a href="register.html?course=cyber-cloud" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 3L4 6.5V12c0 4.6 3.4 8.6 8 9.8 4.6-1.2 8-5.2 8-9.8V6.5L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 12.2 11.3 14 15 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item-title">კიბერუსაფრთხოება და Cloud AI</span>
+                  <span class="dropdown-item-desc">7 თვე • 56 სესია • ინტენსიური</span>
+                </span>
+              </a>
+            </div>
+          </li>
+          <li>
+            <a href="#roadmap" class="nav-link">ეტაპები</a>
+          </li>
+          <li>
+            <a href="#mentors" class="nav-link">მენტორები</a>
+          </li>
+          <li>
+            <a href="#faq" class="nav-link">FAQ</a>
+          </li>
+        </ul>
+        <a href="register.html" class="btn btn-primary nav-cta">
+          <span>რეგისტრაცია</span>
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ინტერაქტიული Hero სლაიდერი -->
+    <section class="hero-section" aria-label="მთავარი სლაიდერი">
+      <div class="container">
+        <div class="hero-slider" id="heroSlider">
+          <div class="slides-viewport">
+
+            <!-- სლაიდი 1 -->
+            <article class="hero-slide active" data-slide="0">
+              <div class="slide-content">
+                <div class="section-badge">
+                  <span class="pulse-dot"></span>
+                  <span>მომავლის კვლევითი ჰაბი</span>
+                </div>
+                <h1 class="slide-title">
+                  აღმოაჩინე <span class="neon-text">ხელოვნური ინტელექტის</span> ახალი ეპოქა
+                </h1>
+                <p class="slide-desc">
+                  AI და თანამედროვე ტექნოლოგიების ცენტრი აერთიანებს მკვლევრებს, ინჟინრებსა და ინოვატორებს — შექმენი რეალური AI პროდუქტები თანამედროვე GPU ინფრასტრუქტურაზე.
+                </p>
+                <div class="slide-metrics">
+                  <div class="slide-metric">
+                    <strong>7–10 თვიანი კურსები</strong>
+                    <span>სიღრმისეული, პრაქტიკული სილაბუსი</span>
+                  </div>
+                  <div class="slide-metric">
+                    <strong>GPU კლასტერი</strong>
+                    <span>24/7 წვდომა ლაბორატორიაში</span>
+                  </div>
+                </div>
+                <div class="slide-actions">
+                  <a href="register.html" class="btn btn-primary">
+                    <span>შემოგვიერთდი დღეს</span>
+                    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                  <a href="#directions" class="btn btn-secondary">
+                    <span>კურსებისა და სილაბუსის ნახვა</span>
+                  </a>
+                </div>
+              </div>
+              <div class="slide-visual" aria-hidden="true">
+                <div class="svg-showcase">
+                  <svg viewBox="0 0 360 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <linearGradient id="gradCyanViolet" x1="0" y1="0" x2="360" y2="320" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#00f0ff"/>
+                        <stop offset="55%" stop-color="#7c3aed"/>
+                        <stop offset="100%" stop-color="#ec4899"/>
+                      </linearGradient>
+                      <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.55"/>
+                        <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+                      </radialGradient>
+                    </defs>
+                    <circle cx="180" cy="160" r="118" fill="url(#coreGlow)"/>
+                    <g class="svg-orbit">
+                      <circle cx="180" cy="160" r="115" stroke="url(#gradCyanViolet)" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.7"/>
+                      <circle cx="180" cy="45" r="7" fill="#00f0ff"/>
+                      <circle cx="295" cy="160" r="6" fill="#ec4899"/>
+                      <circle cx="180" cy="275" r="7" fill="#7c3aed"/>
+                    </g>
+                    <g class="svg-orbit-reverse">
+                      <circle cx="180" cy="160" r="76" stroke="#00f0ff" stroke-width="1.4" stroke-dasharray="10 6" opacity="0.55"/>
+                      <circle cx="104" cy="160" r="5" fill="#7eeeff"/>
+                      <circle cx="234" cy="106" r="5" fill="#c084fc"/>
+                    </g>
+                    <path class="svg-dash-flow" d="M68 95 L180 160 L292 95" stroke="#00f0ff" stroke-width="1.8" opacity="0.75"/>
+                    <path class="svg-dash-flow" d="M68 225 L180 160 L292 225" stroke="#a855f7" stroke-width="1.8" opacity="0.75"/>
+                    <path d="M68 95 L68 225 M292 95 L292 225" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+                    <circle class="svg-pulse-node" cx="68" cy="95" r="11" fill="#0b132b" stroke="#00f0ff" stroke-width="2.5"/>
+                    <circle class="svg-pulse-node" cx="292" cy="95" r="11" fill="#0b132b" stroke="#ec4899" stroke-width="2.5"/>
+                    <circle class="svg-pulse-node" cx="68" cy="225" r="11" fill="#0b132b" stroke="#7c3aed" stroke-width="2.5"/>
+                    <circle class="svg-pulse-node" cx="292" cy="225" r="11" fill="#0b132b" stroke="#00f0ff" stroke-width="2.5"/>
+                    <polygon points="180,118 216,139 216,181 180,202 144,181 144,139" fill="rgba(10,16,38,0.9)" stroke="url(#gradCyanViolet)" stroke-width="2.8"/>
+                    <text x="180" y="167" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="800" font-family="Noto Sans Georgian, sans-serif">AI</text>
+                  </svg>
+                </div>
+              </div>
+            </article>
+
+            <!-- სლაიდი 2 -->
+            <article class="hero-slide" data-slide="1">
+              <div class="slide-content">
+                <div class="section-badge">
+                  <span class="pulse-dot"></span>
+                  <span>გაღრმავებული აკადემია</span>
+                </div>
+                <h2 class="slide-title">
+                  ისწავლე <span class="neon-text">ნეირონული ქსელები</span> რეალურ პროექტებზე
+                </h2>
+                <p class="slide-desc">
+                  საერთაშორისო გამოცდილების მქონე მენტორებთან ერთად ააგე გენერაციული მოდელები, ქართულენოვანი NLP ასისტენტები და კომპიუტერული ხედვის სისტემები.
+                </p>
+                <div class="slide-metrics">
+                  <div class="slide-metric">
+                    <strong>96% დასაქმება</strong>
+                    <span>პარტნიორ ტექ-კომპანიებში</span>
+                  </div>
+                  <div class="slide-metric">
+                    <strong>პერსონალური მენტორი</strong>
+                    <span>კოდის ყოველკვირეული რევიუ</span>
+                  </div>
+                </div>
+                <div class="slide-actions">
+                  <a href="register.html?course=nlp-cv" class="btn btn-primary">
+                    <span>დარეგისტრირდი NLP-ზე</span>
+                    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                  <a href="#mentors" class="btn btn-secondary">
+                    <span>გაიცანი მენტორები</span>
+                  </a>
+                </div>
+              </div>
+              <div class="slide-visual" aria-hidden="true">
+                <div class="svg-showcase">
+                  <svg viewBox="0 0 360 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <linearGradient id="gradDashboard" x1="20" y1="30" x2="340" y2="290" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#00f0ff"/>
+                        <stop offset="100%" stop-color="#ec4899"/>
+                      </linearGradient>
+                    </defs>
+                    <rect x="34" y="42" width="292" height="236" rx="20" fill="rgba(10,17,40,0.88)" stroke="url(#gradDashboard)" stroke-width="2"/>
+                    <circle cx="62" cy="68" r="5" fill="#f43f5e"/>
+                    <circle cx="80" cy="68" r="5" fill="#f59e0b"/>
+                    <circle cx="98" cy="68" r="5" fill="#10b981"/>
+                    <rect x="215" y="61" width="88" height="14" rx="7" fill="rgba(0,240,255,0.18)"/>
+                    <path d="M62 214 L106 184 L150 194 L196 134 L244 148 L298 98" stroke="#00f0ff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path class="svg-dash-flow" d="M62 224 L118 205 L168 172 L224 162 L298 118" stroke="#c084fc" stroke-width="2" stroke-linecap="round"/>
+                    <circle class="svg-pulse-node" cx="196" cy="134" r="7" fill="#00f0ff"/>
+                    <circle class="svg-pulse-node" cx="298" cy="98" r="8" fill="#ec4899"/>
+                    <rect x="62" y="236" width="44" height="20" rx="5" fill="rgba(0,240,255,0.22)"/>
+                    <rect x="120" y="236" width="66" height="20" rx="5" fill="rgba(124,58,237,0.32)"/>
+                    <rect x="200" y="236" width="98" height="20" rx="5" fill="rgba(236,72,153,0.28)"/>
+                  </svg>
+                </div>
+              </div>
+            </article>
+
+            <!-- სლაიდი 3 -->
+            <article class="hero-slide" data-slide="2">
+              <div class="slide-content">
+                <div class="section-badge">
+                  <span class="pulse-dot"></span>
+                  <span>რობოტიკა და კიბერდაცვა</span>
+                </div>
+                <h2 class="slide-title">
+                  შექმენი <span class="neon-text">ჭკვიანი სისტემები</span> და დაცული ღრუბელი
+                </h2>
+                <p class="slide-desc">
+                  გააერთიანე ხელოვნური ინტელექტი ავტონომიურ რობოტიკასთან, IoT სენსორებთან და თანამედროვე კიბერუსაფრთხოების არქიტექტურასთან ერთ სივრცეში.
+                </p>
+                <div class="slide-metrics">
+                  <div class="slide-metric">
+                    <strong>48+ პროექტი</strong>
+                    <span>წარმატებით გაშვებული სტარტაპი</span>
+                  </div>
+                  <div class="slide-metric">
+                    <strong>ჰაკათონები</strong>
+                    <span>ყოველთვიური ინოვაციების სპრინტი</span>
+                  </div>
+                </div>
+                <div class="slide-actions">
+                  <a href="register.html?course=robotics" class="btn btn-primary">
+                    <span>დაიწყე რობოტიკით</span>
+                    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                  <a href="#roadmap" class="btn btn-secondary">
+                    <span>სწავლების ეტაპები</span>
+                  </a>
+                </div>
+              </div>
+              <div class="slide-visual" aria-hidden="true">
+                <div class="svg-showcase">
+                  <svg viewBox="0 0 360 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <linearGradient id="gradShield" x1="80" y1="40" x2="280" y2="280" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="#00f0ff"/>
+                        <stop offset="55%" stop-color="#6366f1"/>
+                        <stop offset="100%" stop-color="#10b981"/>
+                      </linearGradient>
+                    </defs>
+                    <g class="svg-orbit">
+                      <circle cx="180" cy="160" r="118" stroke="rgba(0,240,255,0.35)" stroke-width="1.5" stroke-dasharray="12 10"/>
+                    </g>
+                    <path d="M180 46 L268 82 V154 C268 214 231 258 180 278 C129 258 92 214 92 154 V82 L180 46 Z" fill="rgba(10,18,42,0.9)" stroke="url(#gradShield)" stroke-width="3"/>
+                    <rect x="142" y="120" width="76" height="76" rx="14" fill="rgba(0,240,255,0.12)" stroke="#00f0ff" stroke-width="2.2"/>
+                    <rect x="160" y="138" width="40" height="40" rx="8" fill="url(#gradShield)" opacity="0.88"/>
+                    <path class="svg-dash-flow" d="M162 120V100 M180 120V96 M198 120V100 M162 196V216 M180 196V220 M198 196V216 M142 142H122 M142 158H118 M142 174H122 M218 142H238 M218 158H242 M218 174H238" stroke="#7eeeff" stroke-width="2.2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- სლაიდერის მართვის პანელი -->
+          <div class="slider-controls">
+            <div class="slider-dots" id="sliderDots" role="tablist" aria-label="სლაიდების ინდიკატორები">
+              <button type="button" class="slider-dot active" data-slide-to="0" role="tab" aria-selected="true" aria-label="სლაიდი 1"></button>
+              <button type="button" class="slider-dot" data-slide-to="1" role="tab" aria-selected="false" aria-label="სლაიდი 2"></button>
+              <button type="button" class="slider-dot" data-slide-to="2" role="tab" aria-selected="false" aria-label="სლაიდი 3"></button>
+            </div>
+
+            <div class="slider-progress-wrap">
+              <span class="slider-counter" id="sliderCounter" aria-live="polite">01 / 03</span>
+              <div class="slider-progress-track" aria-hidden="true">
+                <div class="slider-progress-bar" id="sliderProgressBar"></div>
+              </div>
+            </div>
+
+            <div class="slider-arrows">
+              <button type="button" class="slider-arrow" id="sliderPrev" aria-label="წინა სლაიდი">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button type="button" class="slider-arrow" id="sliderNext" aria-label="შემდეგი სლაიდი">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- მიმართულებების / კურსების სექცია -->
+    <section class="content-section" id="directions">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">
+            <span class="pulse-dot"></span>
+            <span>ჩვენი მიმართულებები</span>
+          </div>
+          <h2 class="section-title">
+            თანამედროვე <span class="gradient-text">ტექნოლოგიური პროგრამები</span>
+          </h2>
+          <p class="section-subtitle">
+            რეალისტური ვადებით აგებული სიღრმისეული კურსები — გაეცანი დეტალურ სილაბუსს, კვირის გრაფიკსა და პრაქტიკულ პროექტებს, ან პირდაპირ დარეგისტრირდი.
+          </p>
+        </div>
+
+        <div class="directions-grid">
+          <!-- ბარათი 1: AI და მანქანური სწავლება -->
+          <article class="direction-card tilt-card reveal delay-1">
+            <div>
+              <div class="card-top">
+                <div class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M12 2.5v3.2m0 12.6v3.2M2.5 12h3.2m12.6 0h3.2M5.3 5.3l2.3 2.3m8.8 8.8 2.3 2.3m0-13.4-2.3 2.3m-8.8 8.8-2.3 2.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="card-meta-badges">
+                  <span class="card-level">9 თვე • 72 სესია • ჰიბრიდული</span>
+                  <span class="card-schedule">კვირაში 2 სესია • 2.5 სთ</span>
+                </div>
+              </div>
+              <h3 class="card-title">AI და მანქანური სწავლება</h3>
+              <p class="card-desc">
+                მონაცემთა მეცნიერების ფუნდამენტიდან პროდუქციულ ML მოდელებამდე: მათემატიკური საფუძვლები, Python ეკოსისტემა, პროგნოზირების ალგორითმები და MLOps ავტომატიზაცია.
+              </p>
+            </div>
+            <div>
+              <div class="card-tags">
+                <span class="card-tag">Python</span>
+                <span class="card-tag">PyTorch</span>
+                <span class="card-tag">Scikit-learn</span>
+                <span class="card-tag">MLOps</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn-syllabus" data-syllabus="ai-ml">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8h8M8 12h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  <span>სილაბუსის ნახვა</span>
+                </button>
+                <a href="register.html?course=ai-ml" class="card-link">
+                  <span>რეგისტრაცია ამ მიმართულებაზე</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ბარათი 2: ნეირონული ქსელები და NLP -->
+          <article class="direction-card tilt-card reveal delay-2">
+            <div>
+              <div class="card-top">
+                <div class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12Z" stroke="currentColor" stroke-width="1.8"/>
+                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/>
+                  </svg>
+                </div>
+                <div class="card-meta-badges">
+                  <span class="card-level">10 თვე • 80 სესია • გაღრმავებული</span>
+                  <span class="card-schedule">კვირაში 2 სესია • 3 სთ</span>
+                </div>
+              </div>
+              <h3 class="card-title">ნეირონული ქსელები და NLP</h3>
+              <p class="card-desc">
+                ღრმა სწავლების არქიტექტურები, Transformer მოდელები, LLM Fine-Tuning, RAG ასისტენტების აწყობა და კომპიუტერული ხედვის სისტემების ოპტიმიზაცია.
+              </p>
+            </div>
+            <div>
+              <div class="card-tags">
+                <span class="card-tag">LLM &amp; RAG</span>
+                <span class="card-tag">Transformers</span>
+                <span class="card-tag">Computer Vision</span>
+                <span class="card-tag">AI Agents</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn-syllabus" data-syllabus="nlp-cv">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8h8M8 12h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  <span>სილაბუსის ნახვა</span>
+                </button>
+                <a href="register.html?course=nlp-cv" class="card-link">
+                  <span>რეგისტრაცია ამ მიმართულებაზე</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ბარათი 3: რობოტიკა და IoT სისტემები -->
+          <article class="direction-card tilt-card reveal delay-3">
+            <div>
+              <div class="card-top">
+                <div class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="4.5" y="7" width="15" height="11" rx="3" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M12 3v4M9 12h.01M15 12h.01M9 15.2h6M2.5 12h2m15 0h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="card-meta-badges">
+                  <span class="card-level">8 თვე • 64 სესია • ლაბორატორიული</span>
+                  <span class="card-schedule">კვირაში 2 სესია • კამპუსი</span>
+                </div>
+              </div>
+              <h3 class="card-title">რობოტიკა და IoT სისტემები</h3>
+              <p class="card-desc">
+                მიკროკონტროლერების პროგრამირება, Edge AI მოწყობილობები, ROS 2 ავტონომიური ნავიგაცია და ინდუსტრიული პროცესების ჭკვიანი ავტომატიზაცია.
+              </p>
+            </div>
+            <div>
+              <div class="card-tags">
+                <span class="card-tag">ROS 2</span>
+                <span class="card-tag">Edge AI</span>
+                <span class="card-tag">Embedded C++</span>
+                <span class="card-tag">IoT</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn-syllabus" data-syllabus="robotics">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8h8M8 12h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  <span>სილაბუსის ნახვა</span>
+                </button>
+                <a href="register.html?course=robotics" class="card-link">
+                  <span>რეგისტრაცია ამ მიმართულებაზე</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ბარათი 4: კიბერუსაფრთხოება და Cloud AI -->
+          <article class="direction-card tilt-card reveal delay-4">
+            <div>
+              <div class="card-top">
+                <div class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2.8L4 6.4V12c0 4.8 3.4 8.8 8 10 4.6-1.2 8-5.2 8-10V6.4L12 2.8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                    <path d="M9.2 12.2 11.2 14.2 15.2 9.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="card-meta-badges">
+                  <span class="card-level">7 თვე • 56 სესია • ინტენსიური</span>
+                  <span class="card-schedule">კვირაში 2 სესია • ჰიბრიდული</span>
+                </div>
+              </div>
+              <h3 class="card-title">კიბერუსაფრთხოება და Cloud AI</h3>
+              <p class="card-desc">
+                თანამედროვე ღრუბლოვანი ინფრასტრუქტურის დაცვა, საფრთხეების ავტომატური დეტექცია AI ინსტრუმენტებით, პენეტრაციული ტესტირება და DevSecOps პრაქტიკები.
+              </p>
+            </div>
+            <div>
+              <div class="card-tags">
+                <span class="card-tag">Cloud Security</span>
+                <span class="card-tag">DevSecOps</span>
+                <span class="card-tag">Kubernetes</span>
+                <span class="card-tag">AI Defense</span>
+              </div>
+              <div class="card-actions">
+                <button type="button" class="btn-syllabus" data-syllabus="cyber-cloud">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8h8M8 12h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  <span>სილაბუსის ნახვა</span>
+                </button>
+                <a href="register.html?course=cyber-cloud" class="card-link">
+                  <span>რეგისტრაცია ამ მიმართულებაზე</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- სწავლების ეტაპები (Roadmap — 4 ნაბიჯი) -->
+    <section class="content-section" id="roadmap">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">
+            <span class="pulse-dot"></span>
+            <span>სწავლების ეტაპები</span>
+          </div>
+          <h2 class="section-title">
+            შენი გზა <span class="neon-text">ფუნდამენტიდან კარიერამდე</span>
+          </h2>
+          <p class="section-subtitle">
+            სტრუქტურირებული 4-ეტაპიანი სასწავლო პროცესი, რომელიც ნაბიჯ-ნაბიჯ გარდაქმნის თეორიულ ცოდნას პრაქტიკულ გამოცდილებად და დასაქმებად.
+          </p>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="glass-card roadmap-step reveal delay-1">
+            <div class="roadmap-head">
+              <span class="roadmap-number">01</span>
+              <span class="roadmap-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3>ფუნდამენტი და თეორია</h3>
+            <p>პროგრამირების, ალგორითმების, წრფივი ალგებრისა და სისტემური არქიტექტურის მყარი საფუძვლების ათვისება მენტორის დახმარებით.</p>
+            <span class="roadmap-pill">1–2 თვე • ბაზის აგება</span>
+          </article>
+
+          <article class="glass-card roadmap-step reveal delay-2">
+            <div class="roadmap-head">
+              <span class="roadmap-number">02</span>
+              <span class="roadmap-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M9 3h6M10 3v5.5L5.2 17a2.5 2.5 0 0 0 2.1 3.8h9.4a2.5 2.5 0 0 0 2.1-3.8L14 8.5V3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3>პრაქტიკული ლაბორატორიები</h3>
+            <p>ყოველკვირეული ჰენდს-ონ სესიები ცენტრის GPU კლასტერსა და IoT სტენდებზე, კოდის დეტალური რევიუთი და რეალური მონაცემებით.</p>
+            <span class="roadmap-pill">3–5 თვე • პრაქტიკა</span>
+          </article>
+
+          <article class="glass-card roadmap-step reveal delay-3">
+            <div class="roadmap-head">
+              <span class="roadmap-number">03</span>
+              <span class="roadmap-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5ZM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3>რეალური AI პროექტი</h3>
+            <p>გუნდური ან ინდივიდუალური Capstone პროექტის შექმნა, დეპლოიმენტი და პრეზენტაცია ინდუსტრიის პარტნიორების წინაშე.</p>
+            <span class="roadmap-pill">6–9 თვე • პორტფოლიო</span>
+          </article>
+
+          <article class="glass-card roadmap-step reveal delay-4">
+            <div class="roadmap-head">
+              <span class="roadmap-number">04</span>
+              <span class="roadmap-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 14 7 22l5-2.8L17 22l-1.5-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3>სერტიფიკატი და კარიერული მხარდაჭერა</h3>
+            <p>ვერიფიცირებული სერტიფიკატი, ტექნიკური გასაუბრებების სიმულაცია, GitHub/CV რევიუ და რეკომენდაცია პარტნიორ კომპანიებში.</p>
+            <span class="roadmap-pill">ფინალი • დასაქმება</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- სტატისტიკისა და უპირატესობების სექცია -->
+    <section class="content-section" id="stats">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">
+            <span class="pulse-dot"></span>
+            <span>შედეგები ციფრებში</span>
+          </div>
+          <h2 class="section-title">
+            რატომ ირჩევენ <span class="neon-text">AI ცენტრს</span>
+          </h2>
+          <p class="section-subtitle">
+            ჩვენი ეკოსისტემა აერთიანებს მაღალტექნოლოგიურ ინფრასტრუქტურას, პრაქტიკულ გამოცდილებასა და ძლიერ პროფესიულ ქსელს.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="glass-card stat-card reveal delay-1">
+            <div class="stat-value-wrap neon-text">
+              <span class="counter" data-target="1250" data-suffix="+">0</span>
+            </div>
+            <div class="stat-label">კურსდამთავრებული</div>
+            <div class="stat-sub">წარმატებული ტექ-სპეციალისტი</div>
+          </div>
+
+          <div class="glass-card stat-card reveal delay-2">
+            <div class="stat-value-wrap neon-text">
+              <span class="counter" data-target="48" data-suffix="+">0</span>
+            </div>
+            <div class="stat-label">რეალური AI პროექტი</div>
+            <div class="stat-sub">დანერგილი ინდუსტრიაში</div>
+          </div>
+
+          <div class="glass-card stat-card reveal delay-3">
+            <div class="stat-value-wrap neon-text">
+              <span class="counter" data-target="96" data-suffix="%">0</span>
+            </div>
+            <div class="stat-label">დასაქმების მაჩვენებელი</div>
+            <div class="stat-sub">კურსის დასრულებიდან 6 თვეში</div>
+          </div>
+
+          <div class="glass-card stat-card reveal delay-4">
+            <div class="stat-value-wrap neon-text">
+              <span class="counter" data-target="24" data-suffix="/7">0</span>
+            </div>
+            <div class="stat-label">GPU ლაბორატორია</div>
+            <div class="stat-sub">უწყვეტი ღრუბლოვანი წვდომა</div>
+          </div>
+        </div>
+
+        <div class="advantages-grid">
+          <div class="glass-card advantage-card reveal delay-1">
+            <div class="advantage-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3L2 8l10 5 10-5-10-5ZM6 10.5V16c0 1.8 2.7 3.2 6 3.2s6-1.4 6-3.2v-5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h3>საერთაშორისო მენტორები</h3>
+              <p>პრაქტიკოსი AI ინჟინრები, რომლებიც გეხმარებიან კოდის არქიტექტურასა და კარიერულ ზრდაში.</p>
+            </div>
+          </div>
+
+          <div class="glass-card advantage-card reveal delay-2">
+            <div class="advantage-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/><rect x="9" y="9" width="6" height="6" rx="1" stroke="currentColor" stroke-width="1.8"/><path d="M9 1v3m6-3v3M9 20v3m6-3v3M1 9h3m-3 6h3m16-6h3m-3 6h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h3>მაღალწარმადი ინფრასტრუქტურა</h3>
+              <p>მოდელების სწრაფი წვრთნა ცენტრის გამოყოფილ GPU სერვერებზე დამატებითი ხარჯის გარეშე.</p>
+            </div>
+          </div>
+
+          <div class="glass-card advantage-card reveal delay-3">
+            <div class="advantage-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 14 7 22l5-2.8L17 22l-1.5-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h3>ვერიფიცირებული სერტიფიკატი</h3>
+              <p>ფინალური პროექტის დაცვის შემდეგ მიიღებ ციფრულ სერტიფიკატს და რეკომენდაციას პარტნიორებთან.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- მენტორების გუნდი -->
+    <section class="content-section" id="mentors">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">
+            <span class="pulse-dot"></span>
+            <span>მენტორების გუნდი</span>
+          </div>
+          <h2 class="section-title">
+            ისწავლე <span class="gradient-text">პრაქტიკოსი ინჟინრებისგან</span>
+          </h2>
+          <p class="section-subtitle">
+            ჩვენი ლექტორები ყოველდღიურად ქმნიან AI, რობოტიკისა და ღრუბლოვანი უსაფრთხოების პროდუქტებს წამყვან ტექნოლოგიურ კომპანიებში.
+          </p>
+        </div>
+
+        <div class="mentors-grid">
+          <!-- მენტორი 1 -->
+          <article class="glass-card mentor-card reveal delay-1">
+            <div class="mentor-avatar-wrap" aria-hidden="true">
+              <div class="mentor-avatar-inner">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="100" height="100" fill="#0d1736"/>
+                  <circle cx="50" cy="50" r="44" fill="url(#m1Bg)" opacity="0.35"/>
+                  <defs>
+                    <radialGradient id="m1Bg" cx="50%" cy="35%" r="60%">
+                      <stop offset="0%" stop-color="#00f0ff"/>
+                      <stop offset="100%" stop-color="#0d1736"/>
+                    </radialGradient>
+                  </defs>
+                  <!-- სტილიზებული პორტრეტი -->
+                  <path d="M22 92c3-18 14-27 28-27s25 9 28 27" fill="#1e293b" stroke="#00f0ff" stroke-width="1.6"/>
+                  <path d="M39 67l11 11 11-11" stroke="#7c3aed" stroke-width="2" fill="none"/>
+                  <circle cx="50" cy="40" r="17" fill="#e2c5a8"/>
+                  <path d="M33 37c1-12 9-18 18-18 10 0 17 6 17 18-4-6-11-9-18-9-7 0-13 3-17 9Z" fill="#1e1b4b"/>
+                  <!-- სათვალე -->
+                  <rect x="38" y="37" width="10" height="6.5" rx="2" stroke="#00f0ff" stroke-width="1.6" fill="rgba(0,240,255,0.14)"/>
+                  <rect x="52" y="37" width="10" height="6.5" rx="2" stroke="#00f0ff" stroke-width="1.6" fill="rgba(0,240,255,0.14)"/>
+                  <path d="M48 40h4" stroke="#00f0ff" stroke-width="1.6"/>
+                  <path d="M45 48c3 2.2 7 2.2 10 0" stroke="#7c4a32" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+            <span class="mentor-exp">8+ წელი • AI &amp; MLOps</span>
+            <h3 class="mentor-name">დავით კაპანაძე</h3>
+            <p class="mentor-role">Lead Machine Learning ინჟინერი</p>
+            <p class="mentor-bio">
+              საბანკო და ფინტექ პროგნოზირების მოდელების არქიტექტორი; 20-ზე მეტი პროდუქციული ML სისტემის ავტორი.
+            </p>
+            <div class="mentor-skills">
+              <span class="mentor-skill">PyTorch</span>
+              <span class="mentor-skill">MLOps</span>
+              <span class="mentor-skill">XGBoost</span>
+            </div>
+          </article>
+
+          <!-- მენტორი 2 -->
+          <article class="glass-card mentor-card reveal delay-2">
+            <div class="mentor-avatar-wrap" aria-hidden="true">
+              <div class="mentor-avatar-inner">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="100" height="100" fill="#141132"/>
+                  <circle cx="50" cy="50" r="44" fill="url(#m2Bg)" opacity="0.38"/>
+                  <defs>
+                    <radialGradient id="m2Bg" cx="50%" cy="35%" r="60%">
+                      <stop offset="0%" stop-color="#ec4899"/>
+                      <stop offset="100%" stop-color="#141132"/>
+                    </radialGradient>
+                  </defs>
+                  <path d="M29 43c0-15 9-25 21-25s21 10 21 25v24c-6 4-36 4-42 0V43Z" fill="#2e1065"/>
+                  <path d="M23 92c3-17 13-26 27-26s24 9 27 26" fill="#312e81" stroke="#ec4899" stroke-width="1.6"/>
+                  <circle cx="50" cy="41" r="16" fill="#f1d3b9"/>
+                  <path d="M34 38c3-9 10-14 17-14 8 0 14 5 16 14-5-5-11-7-17-7-6 0-12 2-16 7Z" fill="#2e1065"/>
+                  <circle cx="44" cy="41" r="1.8" fill="#1e1b4b"/>
+                  <circle cx="56" cy="41" r="1.8" fill="#1e1b4b"/>
+                  <path d="M45.5 48.5c2.8 2 6.2 2 9 0" stroke="#9f4d4d" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+            <span class="mentor-exp">7+ წელი • LLM &amp; NLP</span>
+            <h3 class="mentor-name">ნინო მაისურაძე</h3>
+            <p class="mentor-role">Senior NLP &amp; AI არქიტექტორი</p>
+            <p class="mentor-bio">
+              ქართულენოვანი ენობრივი მოდელების, RAG სისტემებისა და კომპიუტერული ხედვის მკვლევარი საერთაშორისო გუნდებში.
+            </p>
+            <div class="mentor-skills">
+              <span class="mentor-skill">Transformers</span>
+              <span class="mentor-skill">RAG</span>
+              <span class="mentor-skill">Vision</span>
+            </div>
+          </article>
+
+          <!-- მენტორი 3 -->
+          <article class="glass-card mentor-card reveal delay-3">
+            <div class="mentor-avatar-wrap" aria-hidden="true">
+              <div class="mentor-avatar-inner">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="100" height="100" fill="#0b1a30"/>
+                  <circle cx="50" cy="50" r="44" fill="url(#m3Bg)" opacity="0.38"/>
+                  <defs>
+                    <radialGradient id="m3Bg" cx="50%" cy="35%" r="60%">
+                      <stop offset="0%" stop-color="#10b981"/>
+                      <stop offset="100%" stop-color="#0b1a30"/>
+                    </radialGradient>
+                  </defs>
+                  <path d="M22 92c3-18 14-27 28-27s25 9 28 27" fill="#0f2942" stroke="#10b981" stroke-width="1.6"/>
+                  <circle cx="50" cy="40" r="16.5" fill="#dfb995"/>
+                  <path d="M33 36c2-11 9-16 17-16 9 0 16 6 17 16-4-4-10-6-17-6-7 0-12 2-17 6Z" fill="#0f172a"/>
+                  <!-- წვერი -->
+                  <path d="M36 45c2 8 8 12 14 12s12-4 14-12c-4 3-9 5-14 5s-10-2-14-5Z" fill="#1e293b" opacity="0.72"/>
+                  <circle cx="44" cy="39.5" r="1.8" fill="#0f172a"/>
+                  <circle cx="56" cy="39.5" r="1.8" fill="#0f172a"/>
+                  <path d="M46 47.5c2.5 1.8 5.5 1.8 8 0" stroke="#7c4a32" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+            <span class="mentor-exp">9+ წელი • Robotics &amp; IoT</span>
+            <h3 class="mentor-name">ლევან ჯავახიშვილი</h3>
+            <p class="mentor-role">რობოტიკისა და Edge AI მენტორი</p>
+            <p class="mentor-bio">
+              ავტონომიური დრონების, ROS 2 ნავიგაციისა და ინდუსტრიული Embedded სისტემების წამყვანი ინჟინერი.
+            </p>
+            <div class="mentor-skills">
+              <span class="mentor-skill">ROS 2</span>
+              <span class="mentor-skill">C++</span>
+              <span class="mentor-skill">Jetson AI</span>
+            </div>
+          </article>
+
+          <!-- მენტორი 4 -->
+          <article class="glass-card mentor-card reveal delay-4">
+            <div class="mentor-avatar-wrap" aria-hidden="true">
+              <div class="mentor-avatar-inner">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="100" height="100" fill="#111634"/>
+                  <circle cx="50" cy="50" r="44" fill="url(#m4Bg)" opacity="0.38"/>
+                  <defs>
+                    <radialGradient id="m4Bg" cx="50%" cy="35%" r="60%">
+                      <stop offset="0%" stop-color="#7c3aed"/>
+                      <stop offset="100%" stop-color="#111634"/>
+                    </radialGradient>
+                  </defs>
+                  <path d="M30 40c0-14 9-22 20-22s20 8 20 22v19c-5 3-35 3-40 0V40Z" fill="#172554"/>
+                  <path d="M23 92c3-17 13-26 27-26s24 9 27 26" fill="#1e1b4b" stroke="#7c3aed" stroke-width="1.6"/>
+                  <circle cx="50" cy="41" r="16" fill="#edd0b6"/>
+                  <path d="M34 38c3-9 9-13 16-13 8 0 14 5 16 13-4-4-10-6-16-6-6 0-12 2-16 6Z" fill="#172554"/>
+                  <circle cx="44" cy="41" r="1.8" fill="#1e1b4b"/>
+                  <circle cx="56" cy="41" r="1.8" fill="#1e1b4b"/>
+                  <path d="M46 48.5c2.5 2 5.5 2 8 0" stroke="#9f4d4d" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+            <span class="mentor-exp">8+ წელი • Cloud &amp; SecOps</span>
+            <h3 class="mentor-name">თამარ გელაშვილი</h3>
+            <p class="mentor-role">Cloud Security &amp; DevSecOps ლიდი</p>
+            <p class="mentor-bio">
+              სერტიფიცირებული ღრუბლოვანი უსაფრთხოების არქიტექტორი (AWS/GCP), AI საფრთხეების ანალიტიკის სპეციალისტი.
+            </p>
+            <div class="mentor-skills">
+              <span class="mentor-skill">Kubernetes</span>
+              <span class="mentor-skill">DevSecOps</span>
+              <span class="mentor-skill">SIEM AI</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ხშირად დასმული კითხვები (FAQ აკორდეონი) -->
+    <section class="content-section" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">
+            <span class="pulse-dot"></span>
+            <span>ხშირად დასმული კითხვები</span>
+          </div>
+          <h2 class="section-title">
+            ყველაფერი, რაც <span class="neon-text">დაწყებამდე გაინტერესებს</span>
+          </h2>
+          <p class="section-subtitle">
+            იხილე პასუხები ყველაზე აქტუალურ კითხვებზე გრაფიკის, წინაპირობების, ფორმატისა და სერტიფიცირების შესახებ.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faqAccordion">
+          <div class="faq-item open reveal delay-1">
+            <button type="button" class="faq-question" aria-expanded="true" aria-controls="faq-ans-1">
+              <span>როგორია სწავლების გრაფიკი და კვირაში რამდენი სესია ტარდება?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer-wrap" id="faq-ans-1">
+              <div class="faq-answer-inner">
+                <p class="faq-answer">
+                  ყველა პროგრამა მოიცავს კვირაში 2 ძირითად ლექცია-სემინარს (სამუშაო დღეებში 19:00–21:30 ან შაბათ-კვირას) და დამატებით კვირაში ერთ ღია მენტორინგის საათს. გრაფიკი სრულად თავსებადია უნივერსიტეტთან ან სამსახურთან.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal delay-2">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-ans-2">
+              <span>რა წინაპირობებია საჭირო კურსზე მოსახვედრად?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer-wrap" id="faq-ans-2">
+              <div class="faq-answer-inner">
+                <p class="faq-answer">
+                  „AI და მანქანური სწავლება“ და „კიბერუსაფრთხოება და Cloud AI“ იწყება საბაზისო მოდულით და დამწყებთათვისაც ხელმისაწვდომია (საკმარისია ლოგიკური აზროვნება და საბაზისო ინგლისური). „ნეირონული ქსელები და NLP“ და „რობოტიკა“ რეკომენდებულია Python-ის ან C++-ის საწყისი ცოდნის მქონე მსმენელებისთვის.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal delay-3">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-ans-3">
+              <span>რა ფორმატით მიმდინარეობს სწავლება — ონლაინ თუ აუდიტორიაში?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer-wrap" id="faq-ans-3">
+              <div class="faq-answer-inner">
+                <p class="faq-answer">
+                  პროგრამების უმეტესობა ჰიბრიდულია: შეგიძლია დაესწრო როგორც კამპუსში (თბილისი, ინოვაციების ქ. №14), ისე ცოცხალ ონლაინ სესიებს. რობოტიკის ლაბორატორიული შეხვედრები ტარდება ადგილზე სპეციალურ სტენდებთან, ხოლო ყველა ლექციის HD ჩანაწერი მუდმივად ხელმისაწვდომია სტუდენტურ პორტალზე.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal delay-4">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-ans-4">
+              <span>რა პრაქტიკულ პროექტებს შევქმნი სწავლის განმავლობაში?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer-wrap" id="faq-ans-4">
+              <div class="faq-answer-inner">
+                <p class="faq-answer">
+                  თითოეული კურსი მოიცავს 3–4 შუალედურ პროექტს და 1 სრულფასოვან ფინალურ (Capstone) პროდუქტს — მაგალითად, ქართულენოვანი RAG ასისტენტი, პროგნოზირების MLOps პლატფორმა, ავტონომიური IoT რობოტი ან Cloud საფრთხეების AI დეტექტორი. ყველა პროექტი იტვირთება შენს GitHub პორტფოლიოში.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal delay-1">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-ans-5">
+              <span>მომეცემა თუ არა სერტიფიკატი და კარიერული მხარდაჭერა?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer-wrap" id="faq-ans-5">
+              <div class="faq-answer-inner">
+                <p class="faq-answer">
+                  დიახ! ფინალური პროექტის წარმატებით დაცვის შემდეგ გაიცემა ორენოვანი (ქართული/ინგლისური) ციფრულად ვერიფიცირებული სერტიფიკატი. დამატებით გადიხარ ტექნიკური ინტერვიუს მომზადებას და საუკეთესო კურსდამთავრებულებს ვაგზავნით პარტნიორი ტექ-კომპანიების ვაკანსიებზე.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal delay-2">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-ans-6">
+              <span>მჭირდება თუ არა მძლავრი კომპიუტერი AI მოდელების გასაშვებად?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer-wrap" id="faq-ans-6">
+              <div class="faq-answer-inner">
+                <p class="faq-answer">
+                  არა — სტანდარტული ლეპტოპი სრულიად საკმარისია. მძიმე გამოთვლებისა და ნეირონული ქსელების წვრთნისთვის ყველა მსმენელს უფასოდ ეძლევა 24/7 წვდომა AI ცენტრის ღრუბლოვან GPU კლასტერზე.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call-to-Action ბლოკი -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-content">
+            <div class="section-badge">
+              <span class="pulse-dot"></span>
+              <span>მიღება დაწყებულია</span>
+            </div>
+            <h2 class="cta-title">
+              მზად ხარ შექმნა <span class="neon-text">მომავლის ტექნოლოგიები</span>?
+            </h2>
+            <p class="cta-desc">
+              შეავსე ონლაინ სარეგისტრაციო ფორმა 2 წუთში, აირჩიე სასურველი მიმართულება და გახდი AI ცენტრის ახალი ნაკადის წევრი.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a href="register.html" class="btn btn-primary">
+              <span>გადასვლა რეგისტრაციაზე</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <span class="cta-note">ადგილები შეზღუდულია • უფასო საორიენტაციო კონსულტაცია</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- დეტალური სილაბუსის მოდალი -->
+  <div class="modal-overlay" id="syllabusModal" role="dialog" aria-modal="true" aria-labelledby="syllabusModalTitle" aria-hidden="true">
+    <div class="modal-card syllabus-modal-card">
+      <button type="button" class="modal-close" id="syllabusCloseBtn" aria-label="სილაბუსის დახურვა">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="syllabus-header">
+        <div class="syllabus-badge" id="syllabusMetaBadge">9 თვე • 72 სესია • ჰიბრიდული</div>
+        <h2 class="syllabus-title" id="syllabusModalTitle">კურსის სილაბუსი</h2>
+      </div>
+
+      <div class="syllabus-body">
+        <div class="syllabus-info-grid">
+          <div class="syllabus-info-box">
+            <div class="syllabus-info-label">ვისთვისაა განკუთვნილი</div>
+            <p class="syllabus-info-text" id="syllabusAudience"></p>
+          </div>
+          <div class="syllabus-info-box">
+            <div class="syllabus-info-label">კვირის გრაფიკი და ფორმატი</div>
+            <p class="syllabus-info-text" id="syllabusSchedule"></p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="syllabus-block-title">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>კურსის მოდულები</span>
+          </h3>
+          <div class="syllabus-modules" id="syllabusModulesList"></div>
+        </div>
+
+        <div>
+          <h3 class="syllabus-block-title">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5ZM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>პრაქტიკული პროექტები</span>
+          </h3>
+          <div class="syllabus-projects" id="syllabusProjectsList"></div>
+        </div>
+      </div>
+
+      <div class="syllabus-footer">
+        <button type="button" class="btn btn-secondary" id="syllabusDismissBtn">დახურვა</button>
+        <a href="register.html" class="btn btn-primary" id="syllabusRegisterLink">
+          <span>ამ კურსზე რეგისტრაცია</span>
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- საერთო Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="#00f0ff" stroke-width="1.8" stroke-linejoin="round"/>
+                <circle cx="12" cy="12" r="3" fill="#00f0ff"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-title">AI ცენტრი</span>
+              <span class="brand-subtitle">TECH &amp; INNOVATION HUB</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            AI და თანამედროვე ტექნოლოგიების ცენტრი — სივრცე, სადაც ცოდნა, კვლევა და პრაქტიკული ინოვაცია ერთიანდება.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">ნავიგაცია</h3>
+          <div class="footer-links">
+            <a href="index.html">მთავარი გვერდი</a>
+            <a href="#directions">მიმართულებები და სილაბუსები</a>
+            <a href="#roadmap">სწავლების ეტაპები</a>
+            <a href="#mentors">მენტორების გუნდი</a>
+            <a href="#faq">ხშირად დასმული კითხვები</a>
+            <a href="register.html">ონლაინ რეგისტრაცია</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">კონტაქტი</h3>
+          <div class="footer-links">
+            <span>თბილისი, ინოვაციების ქ. №14</span>
+            <span>info@aicenter.ge</span>
+            <span>+995 32 200 45 90</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 AI და თანამედროვე ტექნოლოგიების ცენტრი. ყველა უფლება დაცულია.</span>
+        <span>შექმნილია თანამედროვე ვებ-სტანდარტებით</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ონლაინ რეგისტრაცია AI და თანამედროვე ტექნოლოგიების ცენტრის 7–10 თვიან პრაქტიკულ პროგრამებზე.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#050814">
+  <link rel="canonical" href="https://coursestestai.netlify.app/register.html">
+
+  <!-- Open Graph / სოციალური გაზიარება -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ka_GE">
+  <meta property="og:site_name" content="AI და თანამედროვე ტექნოლოგიების ცენტრი">
+  <meta property="og:url" content="https://coursestestai.netlify.app/register.html">
+  <meta property="og:title" content="ონლაინ რეგისტრაცია — AI და თანამედროვე ტექნოლოგიების ცენტრი">
+  <meta property="og:description" content="აირჩიე სასურველი ტექნოლოგიური მიმართულება და შეუერთდი AI ცენტრის ახალ ნაკადს — ონლაინ განაცხადი 2 წუთში.">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ონლაინ რეგისტრაცია — AI ცენტრი">
+  <meta name="twitter:description" content="დარეგისტრირდი AI, NLP, რობოტიკის ან კიბერუსაფრთხოების პროგრამაზე.">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050814'/%3E%3Cpath d='M16 4l10 6v12l-10 6-10-6V10l10-6z' fill='none' stroke='%2300f0ff' stroke-width='2.2'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%2300f0ff'/%3E%3C/svg%3E">
+
+  <title>რეგისტრაცია — AI და თანამედროვე ტექნოლოგიების ცენტრი</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+  <!-- დინამიკური ფონური ვიზუალები -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- საერთო ფიქსირებული ნავიგაცია -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="AI ცენტრი — მთავარი გვერდი">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="#00f0ff" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="12" cy="12" r="3" fill="#00f0ff"/>
+            <path d="M12 2V9M12 15V22M4 6.5L9.4 10.5M14.6 13.5L20 17.5M20 6.5L14.6 10.5M9.4 13.5L4 17.5" stroke="#a855f7" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">AI ცენტრი</span>
+          <span class="brand-subtitle">TECH &amp; INNOVATION HUB</span>
+        </span>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="მენიუს გახსნა" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="მთავარი ნავიგაცია">
+        <ul class="nav-list">
+          <li>
+            <a href="index.html" class="nav-link">მთავარი</a>
+          </li>
+          <li class="nav-dropdown" id="directionsDropdown">
+            <button type="button" class="nav-link dropdown-trigger" id="dropdownTrigger" aria-expanded="false" aria-haspopup="true">
+              <span>მიმართულებები</span>
+              <svg class="dropdown-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="dropdown-menu" role="menu" aria-labelledby="dropdownTrigger">
+              <a href="register.html?course=ai-ml" class="dropdown-item" data-select-course="ai-ml" role="menuitem">
+                <span class="dropdown-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item-title">AI და მანქანური სწავლება</span>
+                  <span class="dropdown-item-desc">9 თვე • 72 სესია • ჰიბრიდული</span>
+                </span>
+              </a>
+              <a href="register.html?course=nlp-cv" class="dropdown-item" data-select-course="nlp-cv" role="menuitem">
+                <span class="dropdown-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item-title">ნეირონული ქსელები და NLP</span>
+                  <span class="dropdown-item-desc">10 თვე • 80 სესია • გაღრმავებული</span>
+                </span>
+              </a>
+              <a href="register.html?course=robotics" class="dropdown-item" data-select-course="robotics" role="menuitem">
+                <span class="dropdown-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><rect x="5" y="7" width="14" height="11" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M12 3v4M9 12h.01M15 12h.01M9 15.5h6M3 12h2m14 0h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item-title">რობოტიკა და IoT სისტემები</span>
+                  <span class="dropdown-item-desc">8 თვე • 64 სესია • ლაბორატორიული</span>
+                </span>
+              </a>
+              <a href="register.html?course=cyber-cloud" class="dropdown-item" data-select-course="cyber-cloud" role="menuitem">
+                <span class="dropdown-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 3L4 6.5V12c0 4.6 3.4 8.6 8 9.8 4.6-1.2 8-5.2 8-9.8V6.5L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 12.2 11.3 14 15 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item-title">კიბერუსაფრთხოება და Cloud AI</span>
+                  <span class="dropdown-item-desc">7 თვე • 56 სესია • ინტენსიური</span>
+                </span>
+              </a>
+            </div>
+          </li>
+          <li>
+            <a href="index.html#roadmap" class="nav-link">ეტაპები</a>
+          </li>
+          <li>
+            <a href="index.html#mentors" class="nav-link">მენტორები</a>
+          </li>
+          <li>
+            <a href="index.html#faq" class="nav-link">FAQ</a>
+          </li>
+        </ul>
+        <a href="register.html" class="btn btn-primary nav-cta active-cta" aria-current="page">
+          <span>რეგისტრაცია</span>
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- გვერდის სათაური -->
+    <section class="register-hero">
+      <div class="container reveal">
+        <div class="section-badge">
+          <span class="pulse-dot"></span>
+          <span>ახალი ნაკადის მიღება</span>
+        </div>
+        <h1 class="section-title">
+          ონლაინ <span class="neon-text">რეგისტრაცია</span>
+        </h1>
+        <p class="section-subtitle">
+          შეავსე ფორმა, გაიარე უსაფრთხოების მოკლე შემოწმება და მომენტალურად იხილე შენი ჩანაწერი ბოლო რეგისტრაციების პანელში.
+        </p>
+      </div>
+    </section>
+
+    <!-- სარეგისტრაციო ფორმა და localStorage სია -->
+    <section class="register-section">
+      <div class="container">
+        <div class="register-layout">
+
+          <!-- მარცხენა სვეტი: სარეგისტრაციო ფორმა -->
+          <div class="glass-card form-card reveal reveal-left">
+            <div class="panel-header">
+              <h2 class="panel-title">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M19 8v6M16 11h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                <span>მონაწილის ანკეტა</span>
+              </h2>
+            </div>
+
+            <form id="registerForm" novalidate>
+              <div class="form-grid">
+                <!-- სახელი -->
+                <div class="form-group" data-field="firstName">
+                  <label for="firstName">სახელი <span class="required-star">*</span></label>
+                  <div class="input-wrap">
+                    <svg class="input-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/>
+                      <path d="M4.5 20a7.5 7.5 0 0 1 15 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                    <input type="text" id="firstName" name="firstName" class="form-control" placeholder="მაგ: გიორგი" autocomplete="given-name" required>
+                  </div>
+                  <span class="error-msg" id="firstNameError" role="alert"></span>
+                </div>
+
+                <!-- გვარი -->
+                <div class="form-group" data-field="lastName">
+                  <label for="lastName">გვარი <span class="required-star">*</span></label>
+                  <div class="input-wrap">
+                    <svg class="input-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/>
+                      <path d="M4.5 20a7.5 7.5 0 0 1 15 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                    <input type="text" id="lastName" name="lastName" class="form-control" placeholder="მაგ: ბერიძე" autocomplete="family-name" required>
+                  </div>
+                  <span class="error-msg" id="lastNameError" role="alert"></span>
+                </div>
+              </div>
+
+              <!-- ელფოსტა -->
+              <div class="form-group" data-field="email" style="margin-top: 1.2rem;">
+                <label for="email">ელფოსტა <span class="required-star">*</span></label>
+                <div class="input-wrap">
+                  <svg class="input-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="giorgi.beridze@example.ge" autocomplete="email" required>
+                </div>
+                <span class="error-msg" id="emailError" role="alert"></span>
+              </div>
+
+              <!-- ტელეფონის ნომერი -->
+              <div class="form-group" data-field="phone">
+                <label for="phone">ტელეფონის ნომერი <span class="required-star">*</span></label>
+                <div class="input-wrap">
+                  <svg class="input-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M6.6 3h3l1.4 4-2 1.6a12.5 12.5 0 0 0 6.4 6.4l1.6-2 4 1.4v3A2.5 2.5 0 0 1 18.5 20C10.5 20 4 13.5 4 5.5A2.5 2.5 0 0 1 6.6 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  </svg>
+                  <input type="tel" id="phone" name="phone" class="form-control" placeholder="+995 555 12 34 56" autocomplete="tel" required>
+                </div>
+                <span class="error-msg" id="phoneError" role="alert"></span>
+              </div>
+
+              <!-- მიმართულების არჩევა Dropdown -->
+              <div class="form-group" data-field="track">
+                <label for="track">სასურველი კურსი / მიმართულება <span class="required-star">*</span></label>
+                <div class="input-wrap">
+                  <svg class="input-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  </svg>
+                  <select id="track" name="track" class="form-control" required>
+                    <option value="">აირჩიეთ მიმართულება...</option>
+                    <option value="ai-ml">AI და მანქანური სწავლება (9 თვე • 72 სესია)</option>
+                    <option value="nlp-cv">ნეირონული ქსელები და NLP (10 თვე • 80 სესია)</option>
+                    <option value="robotics">რობოტიკა და IoT სისტემები (8 თვე • 64 სესია)</option>
+                    <option value="cyber-cloud">კიბერუსაფრთხოება და Cloud AI (7 თვე • 56 სესია)</option>
+                  </select>
+                  <svg class="select-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <span class="error-msg" id="trackError" role="alert"></span>
+              </div>
+
+              <!-- პაროლი და სიმძლავრის ინდიკატორი -->
+              <div class="form-group" data-field="password">
+                <label for="password">პაროლი <span class="required-star">*</span></label>
+                <div class="input-wrap">
+                  <svg class="input-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="4.5" y="10.5" width="15" height="10" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                  <input type="password" id="password" name="password" class="form-control password-input" placeholder="შეიყვანეთ ძლიერი პაროლი" autocomplete="new-password" required>
+                  <button type="button" class="password-toggle" id="passwordToggle" aria-label="პაროლის ჩვენება">
+                    <svg class="eye-open" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z" stroke="currentColor" stroke-width="1.8"/>
+                      <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/>
+                    </svg>
+                    <svg class="eye-closed hidden" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M3 3l18 18M10.6 10.6a3 3 0 0 0 4.2 4.2M9.9 5.2A10.6 10.6 0 0 1 12 5c6.5 0 10 7 10 7a18 18 0 0 1-3.4 4.2M6.2 6.2C3.6 8 2 12 2 12s3.5 7 10 7c1.6 0 3-.4 4.2-1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                </div>
+                <span class="error-msg" id="passwordError" role="alert"></span>
+
+                <!-- პაროლის სიმძლავრის ვიზუალური ბლოკი -->
+                <div class="password-strength-box" id="passwordStrengthBox" data-level="0" aria-live="polite">
+                  <div class="strength-header">
+                    <span class="strength-label">პაროლის სიმძლავრე</span>
+                    <span class="strength-status" id="strengthStatus">შეიყვანეთ პაროლი</span>
+                  </div>
+                  <div class="strength-bars" aria-hidden="true">
+                    <div class="strength-bar"></div>
+                    <div class="strength-bar"></div>
+                    <div class="strength-bar"></div>
+                    <div class="strength-bar"></div>
+                  </div>
+                  <div class="strength-criteria">
+                    <div class="criterion" id="critLength"><span class="crit-dot"></span><span>მინ. 8 სიმბოლო</span></div>
+                    <div class="criterion" id="critUpper"><span class="crit-dot"></span><span>დიდი ლათინური ასო</span></div>
+                    <div class="criterion" id="critNumber"><span class="crit-dot"></span><span>მინ. ერთი ციფრი</span></div>
+                    <div class="criterion" id="critSpecial"><span class="crit-dot"></span><span>სპეციალური სიმბოლო</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-submit-wrap">
+                <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                  <span>რეგისტრაცია</span>
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- მარჯვენა სვეტი: ბოლო რეგისტრაციები (localStorage) -->
+          <aside class="glass-card registrations-card reveal reveal-right" aria-label="ბოლო რეგისტრაციების სია">
+            <div class="panel-header">
+              <h2 class="panel-title">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                <span>ბოლო რეგისტრაციები</span>
+                <span class="count-badge" id="regCountBadge">0</span>
+              </h2>
+              <button type="button" class="btn-ghost hidden" id="clearAllBtn" title="ყველა ჩანაწერის გასუფთავება">
+                გასუფთავება
+              </button>
+            </div>
+
+            <!-- ცარიელი სიის ვიზუალი -->
+            <div class="empty-state" id="emptyRegistrations">
+              <svg viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <circle cx="40" cy="40" r="34" stroke="rgba(0,240,255,0.28)" stroke-width="1.5" stroke-dasharray="6 6"/>
+                <rect x="24" y="22" width="32" height="38" rx="6" fill="rgba(124,58,237,0.16)" stroke="#7c3aed" stroke-width="1.8"/>
+                <path d="M32 34h16M32 42h12M32 50h8" stroke="#00f0ff" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <h3>ჯერ რეგისტრაციები არ არის</h3>
+              <p>შეავსეთ ფორმა მარცხნივ — მონაცემები შეინახება ბრაუზერში (localStorage) და მყისიერად გამოჩნდება აქ.</p>
+            </div>
+
+            <!-- დინამიკური სია -->
+            <div class="registrations-list" id="registrationsList" aria-live="polite"></div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Anti-Bot უსაფრთხოების შემოწმების მოდალი -->
+  <div class="modal-overlay" id="antiBotModal" role="dialog" aria-modal="true" aria-labelledby="antiBotTitle" aria-hidden="true">
+    <div class="modal-card antibot-card">
+      <button type="button" class="modal-close" id="antiBotCloseBtn" aria-label="შემოწმების დახურვა">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <!-- შემოწმების ფორმა -->
+      <div id="botChallengeView">
+        <div class="antibot-header">
+          <div class="antibot-shield" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.8L4 6.4V12c0 4.8 3.4 8.8 8 10 4.6-1.2 8-5.2 8-10V6.4L12 2.8Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+              <path d="M9.2 12.2 11.2 14.2 15.2 9.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h2 class="modal-title" id="antiBotTitle">უსაფრთხოების შემოწმება</h2>
+          <p class="modal-text">რეგისტრაციის დასასრულებლად დაადასტურეთ, რომ არ ხართ ბოტი.</p>
+        </div>
+
+        <form id="antiBotForm" novalidate>
+          <!-- „მე არ ვარ რობოტი“ ჩექბოქსი -->
+          <label class="robot-check-box" id="robotCheckLabel" for="notRobotCheck">
+            <span class="robot-check-left">
+              <input type="checkbox" id="notRobotCheck" class="robot-native-checkbox">
+              <span class="robot-checkbox-visual" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <path d="M4.5 10.5L8.2 14.2L15.8 6.4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="robot-check-label">მე არ ვარ რობოტი</span>
+            </span>
+            <span class="robot-brand-stamp" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="12" cy="12" r="3" fill="currentColor"/>
+              </svg>
+              <span>AI Shield</span>
+            </span>
+          </label>
+
+          <!-- ინტერაქტიული არითმეტიკული დავალება -->
+          <div class="bot-challenge-box">
+            <div class="bot-question-row">
+              <div>
+                <div class="bot-question-label">უპასუხეთ მარტივ კითხვას:</div>
+                <div class="bot-question-text" id="botQuestionText">რამდენია 4 + 3?</div>
+              </div>
+              <button type="button" class="bot-refresh-btn" id="botRefreshBtn" title="ახალი კითხვის გენერირება">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M21 12a9 9 0 1 1-2.64-6.36L21 8M21 3v5h-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>ახალი</span>
+              </button>
+            </div>
+            <input type="text" inputmode="numeric" id="botAnswerInput" class="bot-answer-input" placeholder="შეიყვანეთ რიცხვითი პასუხი" autocomplete="off">
+            <div class="bot-error-msg" id="botErrorMsg" role="alert"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="botVerifyBtn">
+            <span>დადასტურება</span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4.5 10.5L8.2 14.2L15.8 6.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <!-- დადასტურებული მწვანე მდგომარეობა -->
+      <div class="bot-verified-state hidden" id="botVerifiedState" aria-live="polite">
+        <div class="modal-check-wrap" aria-hidden="true">
+          <svg class="check-svg" viewBox="0 0 52 52" fill="none">
+            <circle class="check-circle" cx="26" cy="26" r="24"/>
+            <path class="check-mark" d="M15 27.5l7.2 7.2L37 18.5"/>
+          </svg>
+        </div>
+        <div class="bot-verified-title">დადასტურებულია — თქვენ არ ხართ ბოტი</div>
+        <p class="bot-verified-sub">მიმდინარეობს თქვენი რეგისტრაციის შენახვა...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- წარმატებული რეგისტრაციის მოდალი -->
+  <div class="modal-overlay" id="successModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="მოდალის დახურვა">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="modal-check-wrap" aria-hidden="true">
+        <svg class="check-svg" viewBox="0 0 52 52" fill="none">
+          <circle class="check-circle" cx="26" cy="26" r="24"/>
+          <path class="check-mark" d="M15 27.5l7.2 7.2L37 18.5"/>
+        </svg>
+      </div>
+
+      <h2 class="modal-title" id="modalTitle">რეგისტრაცია წარმატებულია!</h2>
+      <p class="modal-text">
+        გმადლობთ, <strong id="modalUserName">მონაწილევ</strong>! თქვენი განაცხადი შენახულია და დაემატა ბოლო რეგისტრაციების სიას.
+      </p>
+      <div class="modal-track-pill" id="modalTrackName">AI და მანქანური სწავლება</div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary btn-full" id="modalDoneBtn">
+          <span>სიაში ნახვა</span>
+        </button>
+        <a href="index.html" class="btn btn-secondary btn-full">
+          <span>მთავარ გვერდზე დაბრუნება</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- საერთო Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2L20 6.5V17.5L12 22L4 17.5V6.5L12 2Z" stroke="#00f0ff" stroke-width="1.8" stroke-linejoin="round"/>
+                <circle cx="12" cy="12" r="3" fill="#00f0ff"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-title">AI ცენტრი</span>
+              <span class="brand-subtitle">TECH &amp; INNOVATION HUB</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            AI და თანამედროვე ტექნოლოგიების ცენტრი — სივრცე, სადაც ცოდნა, კვლევა და პრაქტიკული ინოვაცია ერთიანდება.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">ნავიგაცია</h3>
+          <div class="footer-links">
+            <a href="index.html">მთავარი გვერდი</a>
+            <a href="index.html#directions">მიმართულებები და სილაბუსები</a>
+            <a href="index.html#roadmap">სწავლების ეტაპები</a>
+            <a href="index.html#mentors">მენტორების გუნდი</a>
+            <a href="index.html#faq">ხშირად დასმული კითხვები</a>
+            <a href="register.html">ონლაინ რეგისტრაცია</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">კონტაქტი</h3>
+          <div class="footer-links">
+            <span>თბილისი, ინოვაციების ქ. №14</span>
+            <span>info@aicenter.ge</span>
+            <span>+995 32 200 45 90</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 AI და თანამედროვე ტექნოლოგიების ცენტრი. ყველა უფლება დაცულია.</span>
+        <span>შექმნილია თანამედროვე ვებ-სტანდარტებით</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
